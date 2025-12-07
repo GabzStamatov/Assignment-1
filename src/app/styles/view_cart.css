@@ -1,0 +1,175 @@
+.view-cart-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fafafa;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
+/* main content under header, above bottom nav */
+.view-cart-main {
+  flex: 1;
+  padding: 12px 12px 70px; /* extra bottom padding for nav */
+}
+
+/* "Your Cart" title */
+.vc-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 12px 0 12px;
+}
+
+/* card that wraps the list of items */
+.vc-items-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px 10px 4px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+}
+
+/* single item row */
+.vc-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.vc-item-row:last-child {
+  border-bottom: none;
+}
+
+/* left side: image + name/price */
+.vc-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* square image placeholder */
+.vc-item-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  background: #f1f1f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 11px;
+  color: #999;
+}
+
+.vc-item-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* name + price text */
+.vc-item-text-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.vc-item-text-price {
+  font-size: 12px;
+  color: #444;
+}
+
+/* right side: quantity controls */
+.vc-item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.vc-qty-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.vc-qty-label {
+  font-size: 11px;
+  color: #777;
+}
+
+/* make the MUI IconButtons small & subtle */
+.vc-qty-row .MuiIconButton-root {
+  width: 28px;
+  height: 28px;
+}
+
+.vc-qty-row span {
+  min-width: 18px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* ------------------ ORDER SUMMARY CARD ------------------ */
+
+.vc-order-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+}
+
+.vc-order-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.vc-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #444;
+}
+
+.vc-row-label {
+  font-weight: 500;
+}
+
+.vc-total-row {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #f0f0f0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ------------------ BUTTONS ------------------ */
+
+.vc-checkout-btn {
+  width: 100%;
+  border-radius: 999px !important;
+  background: #d52b1e !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  margin-top: 8px !important;
+}
+
+.vc-order-more-btn {
+  width: 100%;
+  border-radius: 999px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  margin-top: 8px !important;
+}
+
+/* small error text */
+.vc-message {
+  font-size: 12px;
+  color: #c62828;
+  margin: 8px 0;
+}

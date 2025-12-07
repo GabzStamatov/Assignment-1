@@ -1,0 +1,172 @@
+.customer-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fafafa;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
+/* main area so content doesn't hide behind bottom nav */
+.customer-main {
+  flex: 1;
+  padding: 12px 12px 70px; /* extra bottom padding for nav */
+}
+
+.customer-main h1 {
+  margin-top: 12px;
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+/* -------------------- CATEGORY "CHIPS" ROW -------------------- */
+
+.cust-category-row {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding: 6px 2px;
+}
+
+/* base style for all buttons in the category row */
+.cust-category-row .MuiButton-root {
+  border-radius: 999px;
+  padding: 4px 12px;
+  text-transform: none;
+  font-size: 11px;
+  line-height: 1.2;
+  box-shadow: none;
+  min-width: auto;
+  border-width: 1px;
+}
+
+/* "inactive" chip */
+.cust-category-row .MuiButton-outlined {
+  border-color: #e0e0e0;
+  background: #ffffff;
+  color: #555555;
+}
+
+/* "active" chip */
+.cust-category-row .MuiButton-contained {
+  background: #d52b1e;
+  border-color: #d52b1e;
+  color: #ffffff;
+}
+
+/* -------------------- PRODUCT GRID -------------------- */
+
+.cust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* each product card */
+.cust-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 8px 8px 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* "image" area placeholder at top of card */
+.cust-card-image {
+  background: #f1f1f5;
+  border-radius: 10px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #999999;
+}
+
+/* text area */
+.cust-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cust-card-body strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.cust-card-body span {
+  font-size: 11px;
+  color: #666666;
+}
+
+/* add-to-cart button inside card */
+.cust-card .MuiButton-root {
+  margin-top: 6px;
+  width: 100%;
+  border-radius: 8px;
+  text-transform: none;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: none;
+  padding: 6px 0;
+  background: #d52b1e;
+}
+
+.cust-card .MuiButton-root:hover {
+  background: #b72318;
+}
+
+/* make product images fit nicely inside the grey box */
+.cust-card-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.cust-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cust-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cust-card-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cust-card-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #d52b1e;
+}
+
+.cust-card-desc {
+  font-size: 12px;
+  color: #666;
+  min-height: 30px; /* keeps cards aligned */
+}
+
+.cust-card-btn {
+  border: none;
+  background: #d52b1e;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}

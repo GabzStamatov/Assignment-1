@@ -1,0 +1,99 @@
+/* Header bar */
+.cust-header {
+  background: #d52b1e;
+  color: #ffffff;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 0 0 16px 16px;
+}
+
+.cust-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cust-logo-pill {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: #ffc72c;
+}
+
+.cust-brand-text {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cust-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cust-weather-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #ffc72c;
+  color: #332200;
+  border: none;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cust-weather-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px dotted #000;
+}
+
+.cust-account-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+/* Bottom nav */
+.cust-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #e4e4e4;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-around;
+  padding: 6px 0 4px;
+}
+
+.cust-bottom-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  border: none;
+  background: transparent;
+  font-size: 11px;
+  color: #999;
+  cursor: pointer;
+}
+
+.cust-bottom-nav-item--active {
+  color: #d52b1e;
+}
+
+.cust-bottom-nav-icon {
+  font-size: 18px;
+}
